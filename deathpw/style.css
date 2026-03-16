@@ -1,0 +1,81 @@
+body {
+    background-color: #121212; /* Un fondo oscuro queda pro */
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+
+
+h1 {
+    color: #a90303; /* Color llamativo para el título */
+    text-align: center;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #333;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+h2 {
+
+    color:#7f7f7f;
+    text-align: center;
+}
+ 
+h3 {
+
+    color:#a90303;
+    text-align: center;
+
+
+}
+
+ .foto-logo {
+
+    display: block;
+    margin: 0 auto;
+
+ }
+
+
+ ---------------------------
+
+
+ .tab-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    background-color: #333;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.tab-button.active {
+    background-color: #ff0000; /* Color que resalte la sección activa */
+}
+
+.tab-content {
+    background: #1e1e1e;
+    padding: 20px;
+    border-radius: 5px;
+}
